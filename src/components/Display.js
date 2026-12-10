@@ -2,6 +2,7 @@ import React from "react";
 import { useEffect, useState } from "react";
 import axios from "axios";
 import Card from "./Card";
+import "../assets/Recipes.scss";
 
 const Display = () => {
   const [data, setData] = useState([]);
@@ -34,6 +35,7 @@ const Display = () => {
     <>
       <input
         type="text"
+        value={searchTerm}
         id="search-bar"
         required
         onChange={(e) => {
@@ -48,6 +50,7 @@ const Display = () => {
               const ingredients = getAllIngredients(recipe);
               return ingredients.some((ing) => ing.includes(term));
             });
+
             setFilteredData(filtered);
           }
         }}

@@ -1,8 +1,8 @@
 import React, { useState } from "react";
-import "../assets/Card.scss";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faCaretDown } from "@fortawesome/free-solid-svg-icons";
 import { faCaretUp } from "@fortawesome/free-solid-svg-icons";
+import "../assets/Card.scss";
 
 const Card = ({ recipe }) => {
   const [isExpanded, setIsExpanded] = useState(false);

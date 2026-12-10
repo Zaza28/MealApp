@@ -1,4 +1,10 @@
 .recipes {
   display: flex;
+  flex-direction: row;
   flex-wrap: wrap;
+  justify-content: center;
+  align-content: center;
+  align-items: center;
+  width: 100%;
+  margin: 100px 0px 0px 0px;
 }
