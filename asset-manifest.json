@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/MealApp/static/css/main.24ad41e5.css",
+    "main.js": "/MealApp/static/js/main.f8de6a53.js",
+    "static/js/453.84496776.chunk.js": "/MealApp/static/js/453.84496776.chunk.js",
+    "index.html": "/MealApp/index.html",
+    "main.24ad41e5.css.map": "/MealApp/static/css/main.24ad41e5.css.map",
+    "main.f8de6a53.js.map": "/MealApp/static/js/main.f8de6a53.js.map",
+    "453.84496776.chunk.js.map": "/MealApp/static/js/453.84496776.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.24ad41e5.css",
+    "static/js/main.f8de6a53.js"
+  ]
+}
